@@ -28,7 +28,7 @@ The repository contains:
 - [x] Chapter13-Loading-and-Preprocessing-Data-with-TensorFlow.ipynb
 - [x] Chapter14-Deep-Computer-Vision-Using-Convolutional-Neural-Networks.ipynb
 - [x] Chapter15-Processing-Sequences-Using-RNNs-and-CNNs.ipynb
-- [ ] Chapter16-Natural-Language-Processing-with-RNNs-and-Attention.ipynb
+- [x] Chapter16-Natural-Language-Processing-with-RNNs-and-Attention.ipynb
 
 ## Tools
 
