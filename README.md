@@ -29,7 +29,7 @@ The repository contains:
 - [x] Chapter14-Deep-Computer-Vision-Using-Convolutional-Neural-Networks.ipynb
 - [x] Chapter15-Processing-Sequences-Using-RNNs-and-CNNs.ipynb
 - [x] Chapter16-Natural-Language-Processing-with-RNNs-and-Attention.ipynb
-- [ ] Chapter17-Autoencoders-GANs-and-Diffusion-Models.ipynb
+- [x] Chapter17-Autoencoders-GANs-and-Diffusion-Models.ipynb
 
 ## Tools
 
