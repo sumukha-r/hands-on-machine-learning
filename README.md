@@ -30,6 +30,7 @@ The repository contains:
 - [x] Chapter15-Processing-Sequences-Using-RNNs-and-CNNs.ipynb
 - [x] Chapter16-Natural-Language-Processing-with-RNNs-and-Attention.ipynb
 - [x] Chapter17-Autoencoders-GANs-and-Diffusion-Models.ipynb
+- [x] Chapter18-Reinforcement-Learning.ipynb
 
 ## Tools
 
